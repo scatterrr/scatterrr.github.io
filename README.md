@@ -1,6 +1,6 @@
-# Eric Chan — Portfolio
+# John Chan — Portfolio
 
-Personal portfolio website for **Eric Chan**, Full Stack Developer at SinoPac Securities (Asia), building securities back/middle-office systems and AI document automation.
+Personal portfolio website for **John Chan**, Full Stack Developer at SinoPac Securities (Asia), building securities back/middle-office systems and AI document automation.
 
 **Live site:** https://scatterrr.github.io/
 
