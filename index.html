@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eric Chan — Full Stack Developer | Securities &amp; Finance Systems</title>
+<meta name="description" content="Eric Chan is a Hong Kong-based Full Stack Developer at SinoPac Securities (Asia), building securities back/middle-office systems and AI document automation. Open to Singapore (EP), Bangkok (work permit) and remote roles.">
+<meta property="og:title" content="Eric Chan — Full Stack Developer">
+<meta property="og:description" content="Securities systems + AI document automation. TypeScript · C#/.NET · React. Open to Singapore, Bangkok and remote.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scatterrr.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' fill='%2334d399' text-anchor='middle'%3EEC%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f172a; --card:#111c31; --card2:#0e1830;
+  --text:#e6edf7; --muted:#9fb0c7; --faint:#7286a3;
+  --line:#1e2c47; --accent:#34d399; --accent2:#38bdf8;
+  --chip:#16233d; --radius:14px; --max:1020px;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f7f9fc; --bg2:#ffffff; --card:#ffffff; --card2:#f1f5fa;
+    --text:#0f1c30; --muted:#44597a; --faint:#7186a3;
+    --line:#dce5f0; --accent:#059669; --accent2:#0284c7; --chip:#e9f0f8;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  line-height:1.65; font-size:16.5px; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent2);text-decoration:none}
+a:hover{text-decoration:underline}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+/* nav */
+nav{
+  position:sticky;top:0;z-index:10;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+.logo{font-weight:700;letter-spacing:.02em;color:var(--text);white-space:nowrap}
+.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:20px;font-size:.92rem;overflow-x:auto;scrollbar-width:none}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{color:var(--muted);white-space:nowrap}
+.navlinks a:hover{color:var(--text);text-decoration:none}
+
+/* hero */
+header.hero{padding:84px 0 64px;background:
+  radial-gradient(700px 320px at 85% -60px,color-mix(in srgb,var(--accent) 14%,transparent),transparent 70%),
+  radial-gradient(600px 300px at 5% 0,color-mix(in srgb,var(--accent2) 12%,transparent),transparent 70%),
+  var(--bg2);
+  border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.12;margin:14px 0 10px;letter-spacing:-.01em}
+.tagline{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--muted);max-width:44em}
+.tagline strong{color:var(--text)}
+.avail{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.pill{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);background:var(--chip);border-radius:999px;
+  padding:6px 14px;font-size:.9rem;color:var(--muted)
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;font-size:.98rem;
+  border:1px solid var(--line);color:var(--text);background:var(--card)
+}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#06251a}
+@media (prefers-color-scheme: light){.btn.primary{color:#ffffff}}
+.btn.primary:hover{filter:brightness(1.07)}
+
+/* sections */
+section{padding:64px 0 8px}
+h2{font-size:1.55rem;letter-spacing:-.01em;display:flex;align-items:baseline;gap:12px}
+h2 .no{font-size:.95rem;color:var(--accent);font-weight:600}
+.rule{height:1px;background:var(--line);margin:16px 0 28px}
+.lede{color:var(--muted);max-width:48em}
+.lede strong{color:var(--text)}
+
+/* highlights */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:border-color .15s ease,transform .15s ease
+}
+.card:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));transform:translateY(-2px)}
+.card h3{font-size:1.05rem;margin-bottom:8px;line-height:1.4}
+.card p{color:var(--muted);font-size:.96rem}
+.card .kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+
+/* experience */
+.job{display:grid;grid-template-columns:170px 1fr;gap:8px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:none}
+.when{color:var(--faint);font-size:.9rem;padding-top:3px;white-space:nowrap}
+.job h3{font-size:1.08rem}
+.job .org{color:var(--accent2);font-weight:600}
+.job ul{margin:8px 0 0 18px;color:var(--muted);font-size:.97rem}
+.job li{margin:4px 0}
+.job li strong{color:var(--text);font-weight:600}
+@media (max-width:640px){.job{grid-template-columns:1fr}.when{padding-top:0}}
+
+/* projects */
+.proj{display:flex;flex-direction:column}
+.proj h3 a{color:var(--text)}
+.proj h3 a:hover{color:var(--accent2);text-decoration:none}
+.proj .arrow{color:var(--accent);font-size:.9em}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.tag{
+  font-size:.78rem;padding:3px 10px;border-radius:999px;
+  background:var(--chip);border:1px solid var(--line);color:var(--muted)
+}
+.proj .foot{margin-top:auto;padding-top:16px;font-size:.9rem}
+
+/* skills */
+.skillrows{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.skillrows .card h3{font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.skillrows .tags{margin-top:12px}
+.skillrows .tag{font-size:.85rem;padding:4px 12px;color:var(--text)}
+
+/* contact / footer */
+.contact{
+  background:var(--card2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:34px 30px;margin:26px 0 70px;text-align:center
+}
+.contact h3{font-size:1.35rem;margin-bottom:8px}
+.contact p{color:var(--muted);max-width:36em;margin:0 auto}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--faint);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:var(--muted)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .card{transition:none}
+}
+
+/* print */
+@media print{
+  :root{--bg:#fff;--bg2:#fff;--card:#fff;--card2:#fff;--text:#111;--muted:#333;--faint:#555;--line:#ccc;--chip:#f2f2f2;--accent:#047857;--accent2:#0369a1}
+  nav,.cta{display:none}
+  header.hero{padding:24px 0 16px;background:#fff}
+  section{padding:26px 0 4px}
+  .card,.contact{break-inside:avoid}
+  .reveal{opacity:1;transform:none}
+  a{color:#111;text-decoration:none}
+  .proj h3 a::after{content:" — github.com/scatterrr";font-size:.8em;color:#555}
+  body{font-size:12.5pt}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Eric Chan<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Full Stack Developer · Securities &amp; Finance Systems</p>
+    <h1>Eric Chan</h1>
+    <p class="tagline">I build the systems behind securities operations — <strong>corporate actions, client forms, regulatory reporting</strong> — and put <strong>AI document automation</strong> into production workflows with a human verify-and-approve gate. 5+ years across securities, consulting and e-commerce, on a finance-domain foundation.</p>
+    <div class="avail">
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Open to Singapore · Employment Pass</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Open to Bangkok · Work permit</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Open to remote</span>
+      <span class="pill">Currently Hong Kong · 1-month notice</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="mailto:chungwah1027@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/eric-chan-111669146">LinkedIn</a>
+      <a class="btn" href="https://github.com/scatterrr">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="about" class="reveal">
+  <h2><span class="no mono">01</span> About</h2>
+  <div class="rule"></div>
+  <p class="lede">Full Stack Developer at <strong>SinoPac Securities (Asia)</strong> since August 2026, building back-office and middle-office systems used daily by settlement, sales and P&amp;T teams — and client-facing form flows used by <strong>thousands of clients</strong>. Before that: regional delivery at <strong>EY</strong> across Singapore, Hong Kong, Guam and New Zealand; e-commerce engineering at <strong>YesStyle</strong>; and a year in private banking at <strong>DBS</strong> that still shapes how I think about the users on the other side of finance software.</p>
+  <p class="lede" style="margin-top:14px">My differentiator is practical AI in a regulated setting: local LLM extraction of corporate-action announcements, schema validation, per-field confidence, and nothing auto-approved — staff verify and sign off. <strong>CompTIA Security+</strong> certified (2024–2027).</p>
+
+  <div class="grid">
+    <article class="card">
+      <p class="kicker">AI in production workflow</p>
+      <h3>Corporate-action automation with local Qwen AI</h3>
+      <p>Replaced manual daily extraction from exchange and issuer reports: a local Qwen model reads announcements, structured events are validated, and settlement staff verify and approve. In UAT, covering Hong Kong and US stocks.</p>
+    </article>
+    <article class="card">
+      <p class="kicker">Client-facing, at scale</p>
+      <h3>Digital form fill &amp; sign (W-8BEN pattern)</h3>
+      <p>Guided web form → validation → filled official PDF → e-signature → back-office review, with expiry tracking. Built for thousands of clients, not a demo.</p>
+    </article>
+    <article class="card">
+      <p class="kicker">Back-office reporting</p>
+      <h3>ESG &amp; dividend reporting</h3>
+      <p>Config-driven report generation for securities operations — ESG fund transactions, dividend reports — deterministic output that reconciles, in integer minor units so money never floats.</p>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h2><span class="no mono">02</span> Experience</h2>
+  <div class="rule"></div>
+
+  <div class="job">
+    <div class="when mono">2026 — Present</div>
+    <div>
+      <h3>Full Stack Developer · <span class="org">SinoPac Securities (Asia) Limited</span></h3>
+      <ul>
+        <li><strong>Middle-office system</strong> (TypeScript/Node.js, React, MariaDB): corporate-action option selection for clients, scheduled jobs for corporate-action email/notification, configurable business-flow rules.</li>
+        <li><strong>AI document extraction</strong>: local Qwen model reads corporate-action announcements; staff verify and approve — no auto-approval in a regulated workflow.</li>
+        <li><strong>Digital forms</strong>: guided fill, PDF generation and e-signing on the website (e.g. W-8BEN), serving thousands of clients.</li>
+        <li><strong>Back-office system</strong> (Node.js, C#, JasperReports, SQL Server, MySQL): ESG fund-transaction and dividend reporting for settlement, sales and P&amp;T users.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when mono">2025 — 2026</div>
+    <div>
+      <h3>Programmer II · <span class="org">Shoalter Automation Limited (HKTV)</span></h3>
+      <ul>
+        <li>Automation systems engineering in the HKTV group.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when mono">2023 — 2025</div>
+    <div>
+      <h3>Backend Developer · <span class="org">EY</span></h3>
+      <ul>
+        <li>Regional delivery across <strong>Singapore, Hong Kong, Guam and New Zealand</strong> — multi-market requirements, stakeholders in several time zones.</li>
+        <li>Backend services and APIs in a consulting environment where auditability and handover quality matter.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when mono">2019 — 2023</div>
+    <div>
+      <h3>Analyst Programmer · <span class="org">YesStyle.com</span></h3>
+      <ul>
+        <li>E-commerce platform engineering for a high-traffic international retail business.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when mono">2018 — 2019</div>
+    <div>
+      <h3>Senior Treasures Relationship Executive · <span class="org">DBS Bank</span></h3>
+      <ul>
+        <li>Private-banking client relationships — the finance-domain foundation behind everything since.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when mono">Education</div>
+    <div>
+      <h3>BSSc (Honours), Politics &amp; Public Administration · <span class="org">Hong Kong Open University</span></h3>
+      <ul>
+        <li>Xccelerate full-time Software Engineering Immersive bootcamp (2019).</li>
+        <li>CompTIA Security+ ce — issued Dec 2024, expires Dec 2027.</li>
+        <li>Languages: Cantonese (native), English (professional), Mandarin (professional).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2><span class="no mono">03</span> Projects</h2>
+  <div class="rule"></div>
+  <p class="lede">Open-source reference implementations of the patterns I build at work — synthetic data only, runnable code, verified tests and CI on every repo.</p>
+
+  <div class="grid">
+    <article class="card proj">
+      <p class="kicker">AI · Document automation</p>
+      <h3><a href="https://github.com/scatterrr/corporate-action-ai-extractor">corporate-action-ai-extractor <span class="arrow">↗</span></a></h3>
+      <p>Extract structured corporate-action events from announcements with a local Qwen LLM — schema validation, per-field confidence, human verify-and-approve gate. Nothing auto-approved.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Qwen / Ollama</span><span class="tag">LLM extraction</span><span class="tag">Human-in-the-loop</span></div>
+      <p class="foot"><a href="https://github.com/scatterrr/corporate-action-ai-extractor">github.com/scatterrr/corporate-action-ai-extractor</a></p>
+    </article>
+
+    <article class="card proj">
+      <p class="kicker">Securities · Reporting</p>
+      <h3><a href="https://github.com/scatterrr/securities-reporting-engine">securities-reporting-engine <span class="arrow">↗</span></a></h3>
+      <p>Config-driven report generation for securities back-office reporting (dividends, ESG fund transactions) — integer minor-units money, deterministic output, CLI included.</p>
+      <div class="tags"><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Config-driven</span><span class="tag">CSV</span></div>
+      <p class="foot"><a href="https://github.com/scatterrr/securities-reporting-engine">github.com/scatterrr/securities-reporting-engine</a></p>
+    </article>
+
+    <article class="card proj">
+      <p class="kicker">Regulated forms · Audit</p>
+      <h3><a href="https://github.com/scatterrr/w8ben-digital-form-flow">w8ben-digital-form-flow <span class="arrow">↗</span></a></h3>
+      <p>Guided PDF form fill-and-sign flow for regulated client forms (W-8BEN pattern) — validation rules, SHA-256 audit hash chain, expiry tracking and recollection worklist.</p>
+      <div class="tags"><span class="tag">TypeScript</span><span class="tag">Validation</span><span class="tag">Audit trail</span><span class="tag">E-signature flow</span></div>
+      <p class="foot"><a href="https://github.com/scatterrr/w8ben-digital-form-flow">github.com/scatterrr/w8ben-digital-form-flow</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2><span class="no mono">04</span> Skills</h2>
+  <div class="rule"></div>
+  <div class="skillrows">
+    <div class="card">
+      <h3>Languages &amp; frameworks</h3>
+      <div class="tags">
+        <span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">C# / ASP.NET Core</span>
+        <span class="tag">Node.js</span><span class="tag">React</span><span class="tag">Next.js</span>
+        <span class="tag">Java / Spring Boot</span><span class="tag">Python</span><span class="tag">PHP / Laravel</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Data</h3>
+      <div class="tags">
+        <span class="tag">SQL Server</span><span class="tag">MariaDB / MySQL</span><span class="tag">PostgreSQL</span>
+        <span class="tag">MongoDB</span><span class="tag">Oracle SQL</span><span class="tag">Firebase</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Platform &amp; practice</h3>
+      <div class="tags">
+        <span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">CI/CD</span>
+        <span class="tag">Message queues</span><span class="tag">Microservices</span><span class="tag">REST / GraphQL</span>
+        <span class="tag">Agentic AI development</span><span class="tag">Linux</span><span class="tag">Agile</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2><span class="no mono">05</span> Contact</h2>
+  <div class="rule"></div>
+  <div class="contact">
+    <h3>Open to Singapore, Bangkok &amp; remote</h3>
+    <p>Based in Hong Kong, ready to relocate for the right role — Employment Pass sponsorship for Singapore, work-permit sponsorship for Bangkok, or fully remote. One-month notice.</p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn primary" href="mailto:chungwah1027@gmail.com">chungwah1027@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/eric-chan-111669146">LinkedIn</a>
+      <a class="btn" href="https://github.com/scatterrr">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Eric Chan · Hong Kong</span>
+    <span><a href="mailto:chungwah1027@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/eric-chan-111669146">LinkedIn</a> · <a href="https://github.com/scatterrr">GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('year').textContent = new Date().getFullYear();
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function(e){ e.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, {threshold: 0.08});
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
+</body>
+</html>
